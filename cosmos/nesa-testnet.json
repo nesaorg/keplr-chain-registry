@@ -1,0 +1,55 @@
+{
+  "bech32Config": {
+    "bech32PrefixAccAddr": "nesa",
+    "bech32PrefixAccPub": "nesapub",
+    "bech32PrefixConsAddr": "nesavalcons",
+    "bech32PrefixConsPub": "nesavalconspub",
+    "bech32PrefixValAddr": "nesavaloper",
+    "bech32PrefixValPub": "nesavaloperpub"
+  },
+  "bip44": {
+    "coinType": 118
+  },
+  "chainId": "nesa-testnet-3",
+  "chainName": "Nesa Testnet",
+  "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/nesa-testnet/chain.png",
+  "currencies": [
+    {
+      "coinDecimals": 6,
+      "coinDenom": "NES",
+      "coinGeckoId": "nesa",
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/nesa-testnet/unes.png",
+      "coinMinimalDenom": "unes"
+    }
+  ],
+  "features": ["cosmwasm"],
+  "feeCurrencies": [
+    {
+      "coinDecimals": 6,
+      "coinDenom": "NES",
+      "coinGeckoId": "nesa",
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/nesa-testnet/unes.png",
+      "coinMinimalDenom": "unes",
+      "gasPriceStep": {
+        "average": 0.02,
+        "high": 0.1,
+        "low": 0.01
+      }
+    }
+  ],
+  "isTestnet": true,
+  "nodeProvider": {
+    "email": "dev@nesa.ai",
+    "name": "Nesa",
+    "website": "https://nesa.ai/"
+  },
+  "rest": "https://lcd.dev.nesa.ai",
+  "rpc": "https://rpc.dev.nesa.ai",
+  "stakeCurrency": {
+    "coinDecimals": 6,
+    "coinDenom": "NES",
+    "coinGeckoId": "nesa",
+    "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/nesa-testnet/unes.png",
+    "coinMinimalDenom": "unes"
+  }
+}
